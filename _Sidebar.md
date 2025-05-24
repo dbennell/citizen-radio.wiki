@@ -3,7 +3,7 @@
 - [🏠 Summary](Home)
 - [🗺️ Roadmap](Roadmap)
 
-  - [📊 Ratings System](Feature-Ratings-System)
+  - [📊 Ratings System](New Feature Proposal: User driven ratings)
 
 ---
 - [🛠️ Contributing](Contributing)
