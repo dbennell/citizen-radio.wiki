@@ -28,6 +28,7 @@
 - UI/UX improvements 🎨
 - Analytics and reporting 📊
 - Social media integration 🚀
+- Easy deployment and hosting 🖥️
 
 ## Thanks 🎁
 
